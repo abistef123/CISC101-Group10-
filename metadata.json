@@ -1,0 +1,5 @@
+{
+  "name": "STEM Peer Tutor",
+  "description": "A Socratic STEM tutor for first-year university students that guides through chemistry, math, and physics using analogies and conceptual breakdowns without giving direct answers.",
+  "requestFramePermissions": []
+}

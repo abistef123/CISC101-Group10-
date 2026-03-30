@@ -1,0 +1,41 @@
+@import "tailwindcss";
+@import "katex/dist/katex.min.css";
+
+@theme {
+  --color-bg: #E4E3E0;
+  --color-ink: #141414;
+  --color-line: #141414;
+  --font-mono: 'Courier New', Courier, monospace;
+  --font-sans: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  --font-serif: 'Georgia', serif;
+}
+
+@layer base {
+  body {
+    @apply bg-[var(--color-bg)] text-[var(--color-ink)] font-sans antialiased;
+  }
+}
+
+.markdown-body {
+  @apply space-y-4 leading-relaxed;
+}
+
+.markdown-body p {
+  @apply mb-2;
+}
+
+.markdown-body ul {
+  @apply list-disc pl-5 mb-2;
+}
+
+.markdown-body ol {
+  @apply list-decimal pl-5 mb-2;
+}
+
+.markdown-body code {
+  @apply font-mono bg-black/5 px-1 rounded;
+}
+
+.markdown-body pre {
+  @apply font-mono bg-black/5 p-4 rounded overflow-x-auto;
+}
